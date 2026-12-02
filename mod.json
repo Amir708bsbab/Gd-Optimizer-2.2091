@@ -1,10 +1,15 @@
 {
-	"geode": "2.0.0-beta.21",
-	"gd": "2.204",
-	"version": "v1.0.0",
-	"id": "xanii.gd_optimizer",
-	"name": "GD Optimizer",
-	"developer": "Xanii",
-	"description": "Sets different programs priorities",
-	"repository": "https://github.com/LXanii/GD-Optimizer"
+    "geode": "6.0.0",
+    "gd": {
+        "android": "2.2091"
+    },
+    "id": "xanii.gd-optimizer",
+    "name": "GD Optimizer",
+    "version": "v1.1.0",
+    "developer": "LXanii",
+    "description": "Lag optimizer for Geometry Dash. Android 2.2091 port.",
+    "tags": ["performance"],
+    "links": {
+        "source": "https://github.com/LXanii/GD-Optimizer"
+    }
 }
